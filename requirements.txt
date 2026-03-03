@@ -1,5 +1,5 @@
 opencv-python
-mediapipe
-flask-socketio
+mediapipe==0.10.14
+python-socketio
 eventlet
 numpy
